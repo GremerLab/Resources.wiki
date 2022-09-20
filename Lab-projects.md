@@ -16,5 +16,21 @@ _add links to presentations and manuscripts here_
 _See [Dimensions Github](https://github.com/StreptanthusDimensions)_
  
 ## Gradient Rainfall Manipulation Plots (GRaMPs)
+### Description 
+_add description here_
+### Data
+_add links to data files or folders here_
+### Code and repos
+_add links to repos here_
+### Presentations and papers 
+_add links to presentations and manuscripts here_
 
 ## McLaughlin Seedbank project
+### Description 
+_add description here_
+### Data
+_add links to data files or folders here_
+### Code and repos
+_add links to repos here_
+### Presentations and papers 
+_add links to presentations and manuscripts here_
