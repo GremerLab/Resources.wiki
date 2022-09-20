@@ -4,5 +4,4 @@ Click on links below for information, links, and resources:
 * [[General lab information]]
 * [[Lab protocols|Protocols]]
 * [[Lab expectations]]
-* Gremer lab google drive
-* Gremer lab Box Drive
+
