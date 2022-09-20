@@ -3,6 +3,14 @@ This page is to organize and summarize ongoing and past projects in the lab. Ple
 
 ## Streptanthus tortuosus life history and demography
 
+### Description 
+
+### Data
+
+### Code and repos
+
+### Presentations and papers 
+
 ## Streptanthus Dimensions 
 
 ## Gradient Rainfall Manipulation Plots (GRaMPs)
