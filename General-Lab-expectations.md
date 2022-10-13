@@ -1,5 +1,3 @@
-# Gremer lab expectations 
-
 Welcome to the Gremer lab!  Our lab members are committed to doing strong, reproducible, ethical scientific research and are committed to creating, maintaining, and promoting a safe and inclusive community of research and inquiry.  We expect all members of the lab to establish and cultivate an environment that is conducive to learning, curiosity, and collegiality.  This statement provides more information on how we go about achieving those goals.  
 
 ## General Conduct ## 
