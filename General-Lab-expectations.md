@@ -51,9 +51,9 @@ We strive to be inclusive in our authorship guidelines, which follow those put f
 Data protection and management is key to our goal of doing rigorous, defensible, and reproducible science.  Each member of the lab is responsible for the data they collect, including documentation of how data was collected, analyzed, stored, and published.  
 Generally, files should be stored on Box and your own hard drive/external drive for longer term storage.  Google Drive, docs, and sheets can be used for “living” documents that are being edited, updated, or added to, but finalized versions of any files should be stored on the Gremer Lab Box drive.  If there are documents regularly updated on Google drive (e.g. the lab seed inventory list), they should be regularly downloaded and backed up on Box.  Google Drive is NOT long-term storage.  Back up files to either a hard drive or external drive regularly, in addition to storing it on Box.  
 Our data management protocol includes:
--	* Documenting data collection methods using protocols, README files, and lab or field notebooks, as well as photo documentation of experimental set up, activities, and samples. 
-* -	Protocols should be stored on the Gremer lab Box drive in the protocols folder or in the relevant project folder.  
-* -	Protocols should include enough detail to completely reproduce your methods.  
+- Documenting data collection methods using protocols, README files, and lab or field notebooks, as well as photo documentation of experimental set up, activities, and samples. 
+- Protocols should be stored on the Gremer lab Box drive in the protocols folder or in the relevant project folder.  
+     - Protocols should include enough detail to completely reproduce your methods.  
 * -	Draft protocols can be stored on the shared lab Google drive, but once finalized must be stored on Box.  
 * -	Dates of creation and revision of protocols should be explicitly stated in the protocol document. 
 * -	Hand-written or hard copies of data should be scanned promptly and organized into a ‘scanned data’ folder on Box within the relevant project folder. 
