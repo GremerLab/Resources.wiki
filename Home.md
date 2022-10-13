@@ -3,6 +3,6 @@ Welcome to the Resources wiki! We will use this wiki to organize and provide lin
 Click on links below for information, links, and resources:
 * [[General lab information]]
 * [[Lab protocols|Protocols]]
-* [[General Lab expectations]]
-* [[Personnel expectations]]
+* [[General Lab Expectations]]
+* [[Graduate Student Expectations]]
 
