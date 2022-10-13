@@ -75,7 +75,7 @@ Our data management protocol includes:
 -	Do NOT store data without a README.  
     -	README text files must include key details and information about the data should be stored alongside data files on Box.  These include: 
           -	Why were the data collected?  As part of what project?
-          -     Who collected and entered the data?
+          -	Who collected and entered the data?
           -	When were the data collected?  Where?
           -	What does each column mean?  What units are the data in?
           -	Definitions of any abbreviations or terms
