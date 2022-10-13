@@ -3,5 +3,5 @@ Welcome to the Resources wiki! We will use this wiki to organize and provide lin
 Click on links below for information, links, and resources:
 * [[General lab information]]
 * [[Lab protocols|Protocols]]
-* [[Lab expectations]]
+* [[General Lab expectations]]
 
