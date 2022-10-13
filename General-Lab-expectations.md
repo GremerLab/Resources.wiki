@@ -19,10 +19,10 @@ We are committed to clear, open communication that is based on trust and mutual 
 -	Recognize and respect that lab members may have different working and communication schedules.  Please feel free to send messages on your own schedule but recognize that responses may align with others’ schedules (and the two may be different). 
 -	If there are urgent matters, please contact the relevant lab member directly by phone as needed.  
 
-*Safety*
+### Safety
 We expect research and activities to comply with safe, ethical practices and protocols including compliance with lab, campus, regional, and federal safety guidelines.  Complete safety trainings promptly and conscientiously, refresh and revise protocols regularly as needed, and communicate any concerns or questions to your supervisor or advisor.  See lab safety resources for specifics.  
 
-*Participation* 
+### Participation
 We strive to be a collaborative, interactive lab community.  We expect members to be active participants in our lab, campus, and broader scientific communities and encourage the sharing and discussion of ideas, expertise, guidance, and help.  In our lab, we help each other out when needed and pay it forward- there may be times when you need help, and other times when you can contribute to a group effort.  Be willing to pull together to help our community.   
 _Lab meetings_:
 -	Graduate students and postdocs are expected to participate in lab meetings and lead/organize one lab meeting per term (or more).
@@ -36,7 +36,7 @@ _Seminars_:
 _Social events_: 
 While not required, we encourage members to join us for social lab functions like potlucks, craft nights, or other events.  These events give us an opportunity to get to know each other in addition to our science and promote team work and community.  We expect behavior at these events to follow the conduct guidelines above- be present, kind, respectful, and engaged.  
 
-*Authorship and contributions*
+### Authorship and contributions
 Authorship contributions will be assessed based on contributions to the following key components of a scientific study:
 1.	Conception, development, and design of the study
 2.	Participation in the execution of the study
@@ -45,7 +45,7 @@ Authorship contributions will be assessed based on contributions to the followin
 Generally, an author or coauthor is expected to have significant contributions in at least two to three of these areas.  Our expectation is that author contributions be discussed early and often in project development, execution, and publication.  If an individual’s knowledge, expertise, experiment or system, or data is used for a study, it is our practice to offer and discuss authorship contributions to that individual in early stages of project development and communicate with that individual as the project progresses.  
 We strive to be inclusive in our authorship guidelines, which follow those put forward by the Ecological Society of America and are fairly standard in the field.  However, we recognize that historically underrepresented or marginalized groups have not always received recognition of their contributions.  Please keep this in mind when considering authorship contributions and make sure to consider and acknowledge contributions from all team members that meet the criteria above.  When undergraduates are involved in the project, please discuss contributions early and often and extend involvement beyond graduation when possible and appropriate.  Lead authors are responsible for keeping contributors and collaborators apprised of progress and activities and included in development, implementation, and publication of studies.  All authors are responsible for having read, understood, and approved manuscripts for publication.  
 
-*Data management*
+### Data management
 Data protection and management is key to our goal of doing rigorous, defensible, and reproducible science.  Each member of the lab is responsible for the data they collect, including documentation of how data was collected, analyzed, stored, and published.  
 Generally, files should be stored on Box and your own hard drive/external drive for longer term storage.  Google Drive, docs, and sheets can be used for “living” documents that are being edited, updated, or added to, but finalized versions of any files should be stored on the Gremer Lab Box drive.  If there are documents regularly updated on Google drive (e.g. the lab seed inventory list), they should be regularly downloaded and backed up on Box.  Google Drive is NOT long-term storage.  Back up files to either a hard drive or external drive regularly, in addition to storing it on Box.  
 Our data management protocol includes:
@@ -70,7 +70,7 @@ Our data management protocol includes:
 -	Final data analyses scripts should be organized and carefully commented.  Graduate students, postdocs, and technicians are expected to use GitHub to compile and share scripts, including cleaning and formatting scripts.  
 -	Data and associated scripts for analyses should be made public immediately at the time of publication or within two years of completion of the project.  
 
-*Departing the lab*
+### Departing the lab
 The nature of our community is that folks, besides Jenny, will eventually move on.  When that time comes, we ask you to:
 -	Provide clear communication about your departure schedule and coordinate meeting with Jenny or your advisor/supervisor before you go.
 -	Provide clear documentation of your data, analyses, and samples.  Follow the guidelines above in data management. 
