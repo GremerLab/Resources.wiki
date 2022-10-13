@@ -54,23 +54,23 @@ Our data management protocol includes:
 - Documenting data collection methods using protocols, README files, and lab or field notebooks, as well as photo documentation of experimental set up, activities, and samples. 
 - Protocols should be stored on the Gremer lab Box drive in the protocols folder or in the relevant project folder.  
      - Protocols should include enough detail to completely reproduce your methods.  
-* -	Draft protocols can be stored on the shared lab Google drive, but once finalized must be stored on Box.  
-* -	Dates of creation and revision of protocols should be explicitly stated in the protocol document. 
-* -	Hand-written or hard copies of data should be scanned promptly and organized into a ‘scanned data’ folder on Box within the relevant project folder. 
-* -	After scanning, hard copies should be stored in lab file cabinets, labeled with the project, year, and name(s) of project leaders.  
-* -	Samples or specimens should be stored appropriately in the lab (or freezer) and clearly labeled with your name, the project, the date, and a brief description of contents (e.g. “seeds” or “biomass”).  
-* -	Photos should be stored in a “photos” folder in the relevant Box folder.
-* -	Entered data is to be stored in a “Raw Data” folder on the Gremer Lab Box Drive within the relevant project folder and stored as a .csv file along with the README file for those data.  
-* -	Do NOT store data without a README.  
-* -	README text files must include key details and information about the data should be stored alongside data files on Box.  These include: 
-* -	Why were the data collected?  As part of what project?
-* -	Who collected and entered the data?
-* -	When were the data collected?  Where?
-* -	What does each column mean?  What units are the data in?
-* -	Definitions of any abbreviations or terms
-* -	Any data checking, cleaning, or formatting should be done in R, with a script documenting EVERYTHING done to the data.  This should be done using version control.  Store cleaning and formatting scripts in the workflow in the relevant GitHub repository. If you don’t use GitHub (and you should) make sure cleaning and formatting scripts are stored with the data.  
-* -	Final data analyses scripts should be organized and carefully commented.  Graduate students, postdocs, and technicians are expected to use GitHub to compile and share scripts, including cleaning and formatting scripts.  
-* -	Data and associated scripts for analyses should be made public immediately at the time of publication or within two years of completion of the project.  
+     -	Draft protocols can be stored on the shared lab Google drive, but once finalized must be stored on Box.  
+     -	Dates of creation and revision of protocols should be explicitly stated in the protocol document. 
+-	Hand-written or hard copies of data should be scanned promptly and organized into a ‘scanned data’ folder on Box within the relevant project folder. 
+      -	After scanning, hard copies should be stored in lab file cabinets, labeled with the project, year, and name(s) of project leaders.  
+-	Samples or specimens should be stored appropriately in the lab (or freezer) and clearly labeled with your name, the project, the date, and a brief description of contents (e.g. “seeds” or “biomass”).  
+-	Photos should be stored in a “photos” folder in the relevant Box folder.
+-	Entered data is to be stored in a “Raw Data” folder on the Gremer Lab Box Drive within the relevant project folder and stored as a .csv file along with the README file for those data.  
+-	Do NOT store data without a README.  
+    -	README text files must include key details and information about the data should be stored alongside data files on Box.  These include: 
+          -	Why were the data collected?  As part of what project?
+          -     Who collected and entered the data?
+          -	When were the data collected?  Where?
+          -	What does each column mean?  What units are the data in?
+          -	Definitions of any abbreviations or terms
+-	Any data checking, cleaning, or formatting should be done in R, with a script documenting EVERYTHING done to the data.  This should be done using version control.  Store cleaning and formatting scripts in the workflow in the relevant GitHub repository. If you don’t use GitHub (and you should) make sure cleaning and formatting scripts are stored with the data.  
+-	Final data analyses scripts should be organized and carefully commented.  Graduate students, postdocs, and technicians are expected to use GitHub to compile and share scripts, including cleaning and formatting scripts.  
+-	Data and associated scripts for analyses should be made public immediately at the time of publication or within two years of completion of the project.  
 
 ### Departing the lab
 The nature of our community is that folks, besides Jenny, will eventually move on.  When that time comes, we ask you to:
