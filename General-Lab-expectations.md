@@ -40,9 +40,11 @@ _Seminars_:
 -	Meet with seminar speakers whenever possible.  This is a great way to network, get feedback, learn, and get new ideas.  Meet with seminar speakers individually, or with others or in a group to facilitate comfort and discussion.  
 
 _Social events_: 
+
 While not required, we encourage members to join us for social lab functions like potlucks, craft nights, or other events.  These events give us an opportunity to get to know each other in addition to our science and promote team work and community.  We expect behavior at these events to follow the conduct guidelines above- be present, kind, respectful, and engaged.  
 
 ### Authorship and contributions
+
 Authorship contributions will be assessed based on contributions to the following key components of a scientific study:
 1.	Conception, development, and design of the study
 2.	Participation in the execution of the study
