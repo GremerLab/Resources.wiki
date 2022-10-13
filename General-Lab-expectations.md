@@ -11,7 +11,7 @@ We also recognize that in order to do excellent science, we need to take care of
 
 Finally, behave in a manner in shared spaces that maintains a safe, respectful, and pleasant space.  Ask each other which pronouns to use.  Stay home if you are not feeling well.  Be courteous to others in shared spaces by not being disruptive and cleaning up after yourself.  Respect personal space and comfort.  Secure space and belongings by keeping doors locked when others aren’t around, caring for equipment, and returning items to their original locations after use.       
 
-*Communication*
+### Communication
 We are committed to clear, open communication that is based on trust and mutual respect.  We also promote the exchange of information, ideas, and resources.  Communication is expected to be guided by the principles of conduct outlined above.  In addition to those guidelines, here are ways we expect communication to proceed:
 -	Digital communication should be conducted primarily over Slack.  Please post communication to the relevant Slack channel if appropriate, since that keeps messages organized by project or topic.  If that is not appropriate use the direct messaging function in Slack.
 -	Use email if that is more appropriate, such as when it includes members outside of our group or for formal reasons.  
