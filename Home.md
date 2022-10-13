@@ -5,4 +5,7 @@ Click on links below for information, links, and resources:
 * [[Lab protocols|Protocols]]
 * [[General Lab Expectations]]
 * [[Graduate Student Expectations]]
+* [[Postdoctoral Researcher Expectations]]
+* [[Undergraduate Student Expectations]]
+
 
