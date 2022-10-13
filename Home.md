@@ -4,4 +4,5 @@ Click on links below for information, links, and resources:
 * [[General lab information]]
 * [[Lab protocols|Protocols]]
 * [[General Lab expectations]]
+* [[Personnel expectations]]
 
