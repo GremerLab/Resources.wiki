@@ -38,6 +38,7 @@ _Seminars_:
 -	Graduate students and postdocs are expected to attend seminars, at least 1-2 per week.  Our group typically attends the Center for Population Biology and the Ecology & Evolution seminars, but there are many seminar series to choose from.  
 -	Go to seminars even if the title or topic is not directly related to your particular project or field of study.  We attend seminars to learn new ideas, broaden our understanding, and get inspiration, among other benefits.  You may be surprised by what you can gain by attending a diversity of seminars.  
 -	Meet with seminar speakers whenever possible.  This is a great way to network, get feedback, learn, and get new ideas.  Meet with seminar speakers individually, or with others or in a group to facilitate comfort and discussion.  
+
 _Social events_: 
 While not required, we encourage members to join us for social lab functions like potlucks, craft nights, or other events.  These events give us an opportunity to get to know each other in addition to our science and promote team work and community.  We expect behavior at these events to follow the conduct guidelines above- be present, kind, respectful, and engaged.  
 
@@ -56,7 +57,9 @@ All authors are responsible for having read, understood, and approved manuscript
 
 ### Data management
 Data protection and management is key to our goal of doing rigorous, defensible, and reproducible science.  Each member of the lab is responsible for the data they collect, including documentation of how data was collected, analyzed, stored, and published.  
+
 Generally, files should be stored on Box and your own hard drive/external drive for longer term storage.  Google Drive, docs, and sheets can be used for “living” documents that are being edited, updated, or added to, but finalized versions of any files should be stored on the Gremer Lab Box drive.  If there are documents regularly updated on Google drive (e.g. the lab seed inventory list), they should be regularly downloaded and backed up on Box.  Google Drive is NOT long-term storage.  Back up files to either a hard drive or external drive regularly, in addition to storing it on Box.  
+
 Our data management protocol includes:
 
 - Documenting data collection methods using protocols, README files, and lab or field notebooks, as well as photo documentation of experimental set up, activities, and samples. 
