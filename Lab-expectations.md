@@ -1,1 +1,0 @@
-# Gremer lab expectations 
