@@ -1,4 +1,4 @@
-Welcome to the Resources wiki! We will use this wiki to organize and provide links to Gremer lab resources, information, and projects.  
+Welcome to the Gremer Lab Resources wiki! We will use this wiki to organize and provide links to Gremer lab resources, information, and projects.  
 
 Click on links below for information, links, and resources:
 * [[General Lab Expectations]]
