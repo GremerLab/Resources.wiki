@@ -16,7 +16,7 @@ We are committed to clear, open communication that is based on trust and mutual 
 -	Digital communication should be conducted primarily over Slack.  Please post communication to the relevant Slack channel if appropriate, since that keeps messages organized by project or topic.  If that is not appropriate use the direct messaging function in Slack.
 -	Use email if that is more appropriate, such as when it includes members outside of our group or for formal reasons.  
 -	Respond to communication in a timely manner and let us know when you will be unable to do so.  In addition to communicating with other lab members directly, especially advisor(s) and/or supervisor(s), please use the Gremer lab availability calendar to indicate times when you will be unavailable or out of contact.
--	Recognize and respect that lab members may have different working and communication schedules.  Please feel free to send messages on your own schedule but recognize that responses may align with others’ schedules (and the two may be different). 
+-	Recognize and respect that lab members may have different working and communication schedules.  Please feel free to send messages on your own schedule but recognize that responses will align with others’ schedules (and the two may be different). 
 -	If there are urgent matters, please contact the relevant lab member directly by phone as needed.  
 
 ### Safety
