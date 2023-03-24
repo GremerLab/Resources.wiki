@@ -90,4 +90,4 @@ The nature of our community is that folks, besides Jenny, will eventually move o
 -	Upload any presentations, posters, or manuscripts (or theses) related to your work on the Gremer lab Box drive in the appropriate folder.  
 -	Turn in your keys to the EVE office and/or any other offices (e.g. Plant Biology) and let Jenny know that you did so.  
 -	Provide your contact information.  
--	Keep in touch!  One of our (Jenny’s at least) favorite things is to hear what folks are up to after they leave thelab. We encourage you to keep in touch about ongoing projects as well.  
+-	Keep in touch!  One of our (Jenny’s at least) favorite things is to hear what folks are up to after they leave the lab. We encourage you to keep in touch about ongoing projects as well.  
