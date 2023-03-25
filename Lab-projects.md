@@ -15,6 +15,17 @@ _add links to presentations and manuscripts here_
 ## Streptanthus Dimensions 
 _See [Dimensions Github](https://github.com/StreptanthusDimensions)_
  
+## IntBIO: Integrative Demography: Combining Ecology, Remote Sensing, and Genomics to Understand Population Dynamics
+
+### Description 
+_add description here_
+### Data
+_add links to data files or folders here_
+### Code and repos
+_add links to repos here_
+### Presentations and papers 
+_add links to presentations and manuscripts here_
+
 ## Gradient Rainfall Manipulation Plots (GRaMPs)
 ### Description 
 _add description here_
