@@ -7,4 +7,3 @@ Click on links below for information, links, and resources:
 * [[General Gremer lab information]]
 * [[Lab protocols|Protocols]]
 * [[Lab Projects]]
-* [[Resources for new lab members]]
