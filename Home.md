@@ -6,3 +6,4 @@ Click on links below for information, links, and resources:
 * [[Safety]]
 * [[General lab information]]
 * [[Lab protocols|Protocols]]
+* [[Lab Projects]]
