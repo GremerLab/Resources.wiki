@@ -1,4 +1,5 @@
 Gremer lab undergraduate expectations 
+
 Please review the [general Gremer lab expectations]( https://github.com/GremerLab/Resources/wiki/General-Lab-Expectations).  This document will provide additional information specific to undergraduate students, interns, assistants, and researchers in the lab.  
 What we expect of you:  
 1.	*Be an engaged member of the lab and contribute to our collaborative and inclusive lab environment.* Treat each other with respect and courtesy.  Provide feedback on each other’s ideas, experiments, presentations, and drafts.  
