@@ -13,4 +13,4 @@ You can expect me to:
 -	Help you to broaden your professional network.  
 -	Communicate in a timely and clear manner.  
 -	Have a balance for work and life of my own.  My work hours are generally Monday to Friday (~8 to 6 or so), and I often do not check email or Slack over weekends or holidays.  I will post to the lab calendar if I will be out of the office or unavailable.  
--	Help you connect with resources so that you have support you need to succeed in my lab and beyond, including support for professional growth as well as mental and physical health resources.      
+-	Help you connect with resources so that you have support you need to succeed in my lab and beyond, including support for professional growth as well as mental and physical health and wellness resources.      
