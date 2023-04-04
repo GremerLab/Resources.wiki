@@ -1,5 +1,5 @@
-* [Lab Safety Documents](https://ucdavis.app.box.com/folder/116415919569)
-* [Field Safety Documents](https://ucdavis.app.box.com/folder/8615965389)
+* [Lab Safety Documents](https://ucdavis.app.box.com/folder/8615965389)
+* [Field Safety Documents](https://ucdavis.app.box.com/folder/116415919569)
 
 * Safety contacts:
 
