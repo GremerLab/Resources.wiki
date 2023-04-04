@@ -1,4 +1,4 @@
-IN addition to lab safety trainings that you will do online or in the lab, here are links to our safety documents: 
+In addition to lab safety trainings that you will do online or in the lab, here are links to our safety documents: 
 * [Lab Safety Documents](https://ucdavis.app.box.com/folder/8615965389)
 * [Field Safety Documents](https://ucdavis.app.box.com/folder/116415919569)
 
