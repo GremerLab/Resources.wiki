@@ -4,7 +4,7 @@ You can expect me to:
 -	Help you achieve your academic and career goals and by doing my best to help you build skills, knowledge, and experience towards them.  
 -	Provide mentorship on research ideas and projects, from idea development through implementation through to communication of results in scientific journals and other formats.  
 -	Meet with you regularly to discuss science, progress, professional development, and careers.  
--	Provide feedback on your progress and timelines, including recognizing good progress as well as discussing areas that may need additional help.  
+-	Provide feedback on your progress and timelines, including recognizing good progress as well as discussing areas that may need additional improvement.  
 -	Provide timely feedback on proposals, abstracts, manuscripts, presentations, and other projects.  Please discuss timelines with me for feedback, but typically expect about a two-week turn around.  
 -	Acknowledge and celebrate your accomplishments.  
 -	Act as a professional reference and write letters of recommendation.  
