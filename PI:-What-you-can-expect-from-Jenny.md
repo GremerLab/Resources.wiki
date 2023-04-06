@@ -8,7 +8,7 @@ You can expect me to:
 -	Provide timely feedback on proposals, abstracts, manuscripts, presentations, and other projects.  Please discuss timelines with me for feedback, but typically expect about a two-week turn around.  
 -	Acknowledge and celebrate your accomplishments.  
 -	Act as a professional reference and write letters of recommendation.  
--	Clear communication about salary, research, and travel funding.  
+-	Clearly communicate information on salary, research, and travel funding.  
 -	Ensure that the science we do in the lab is rigorous, reproducible, and ethical.
 -	Help you to broaden your professional network.  
 -	Communicate in a timely and clear manner.  
