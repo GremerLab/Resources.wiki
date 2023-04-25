@@ -6,7 +6,7 @@ What Jenny expects of you:
 4.	Make an effort to be present in the lab community, and balance this with your own work and life schedule.  Be in the lab enough to interact and build lab community.  This facilitates peer and near-peer learning, builds relationships, and can be critical for your own productivity, as well as paying it forward for others in the lab.  Attend lab functions.  
 5.	Develop independent research ideas, which requires deep dives into the literature, attending seminars, brainstorming, and discussion.  Engage with the current state of knowledge, be creative about new directions, and seek guidance early and often.  
 6.	Engage with constructive criticism and feedback.  Be open and receptive to feedback from me, other mentors and scientists, peers, and others.  Provide constructive, supportive criticism to others.  
-7.	Provide timely notice of when you need feedback and when you need a reference or letter of recommendation.  Remind me a week in advance of deadlines.  
+7.	Provide timely notice of when you need feedback and when you need a reference or letter of recommendation.  Remind me a week in advance of deadlines.  If I haven’t written you a letter yet, make sure to give me at least a month notice.
 8.	Use your meeting time with me well.  Come prepared with ideas, results, and progress.  Make an agenda for our meetings, share it with me, and we can fill in notes and action items together in our meetings.  Google docs is a great way to do this, and we can have a shared document that we add to.  
 9.	Attend research seminars, at least 1-2 per week.  More when you are getting started and developing research ideas.  
 10.	Adhere to rigorous data management.  See data management guidelines in the general lab expectations document.  
