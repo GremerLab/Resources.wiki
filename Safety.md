@@ -1,6 +1,6 @@
-Your safety is of the highest importance to our lab group and the University.
+Your safety is of the highest importance to our lab group and the University. You will need to coordinate with the lab technician or Brenda Cameron to complete in-person Site Specific Safety Orientations for each lab room you intend to work in (Gremer, Schmitt, Strauss).
 
-Please search for and complete the following online safety trainings through the [Learning Management System (LMS)](https://lms.ucdavis.edu/)
+Please search for and complete the following required online safety trainings through the [Learning Management System (LMS)](https://lms.ucdavis.edu/)
 * Heat Illness Prevention
 * UC Laboratory Safety Fundamentals
 * UC General Compliance Briefing: University of California Ethical Values and Conduct
