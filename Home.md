@@ -20,7 +20,7 @@ Welcome to the Gremer Lab Resources wiki! We will use this wiki to organize and 
 * [[Email mailing lists to join]]
 * If you aren't already added to these google calendars, ask Jenny to add you: Gremer lab availability and meetings, Gremer/Strauss lab balances, and any project specific google calendars
 * ADD LINK TO ORDERING HERE
-* ADD LINK TO INSTRUCTIONS FOR FLEET AND/OR RENTAL VEHICLES HERE
+* [Renting a Fleet Car](https://facilities.ucdavis.edu/fleet-services)
 
 
 
@@ -36,4 +36,5 @@ Welcome to the Gremer Lab Resources wiki! We will use this wiki to organize and 
 
 # Other useful information
 * ADD LINK TO FIELD WORK PLANNING DOCS HERE
-* ADD LINK TO FIELD PERMITS INSTRUCTIONS HERE
+* [Applying for Permits](https://ucdavis.app.box.com/file/1214829223545)
+
