@@ -11,7 +11,7 @@ Welcome to the Gremer Lab Resources wiki! We will use this wiki to organize and 
 
 # Getting started in the Gremer lab
 * [[Safety]]
-* [Lab website](https://gremerlab.faculty.ucdavis.edu/)
+* [Lab website](https://gremerlab.faculty.ucdavis.edu/), send a photo and bio to Jenny to be added.  
 * [Lab github](https://github.com/GremerLab)
 * [Shared lab Google Drive](https://drive.google.com/drive/u/0/folders/0AHAZX7xLzF-sUk9PVA)
 * [Lab Box drive](https://ucdavis.app.box.com/folder/6779610130?s=588up9sosa4b6lw4pa093wp3nyhue6to)
