@@ -12,15 +12,9 @@ Welcome to the Gremer Lab Resources wiki! We will use this wiki to organize and 
 # Getting started in the Gremer lab
 
 
-#Safety
+# Safety
 
-#Lab projects 
+# Lab projects 
 
 
-Click on links below for information, links, and resources:
-* [[General Lab Expectations]]
-* [[Personnel Expectations]]
-* [[Safety]]
-* [[General Gremer lab information]]
-* [[Lab protocols|Protocols]]
-* [[Lab Projects]]
+# Other useful information
