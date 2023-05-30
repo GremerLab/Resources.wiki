@@ -11,6 +11,17 @@ Welcome to the Gremer Lab Resources wiki! We will use this wiki to organize and 
 
 # Getting started in the Gremer lab
 * Check links for safety information and training in next section
+* [Lab website](https://gremerlab.faculty.ucdavis.edu/)
+* [Lab github](https://github.com/GremerLab)
+* [Shared lab Google Drive](https://drive.google.com/drive/u/0/folders/0AHAZX7xLzF-sUk9PVA)
+* [Lab Box drive](https://ucdavis.app.box.com/folder/6779610130?s=588up9sosa4b6lw4pa093wp3nyhue6to
+* ADD LINK TO CONTACT LIST HERE
+* [[Email mailing lists to join]]
+* ADD LINK TO ORDERING HERE
+* ADD LINK TO INSTRUCTIONS FOR FLEET AND/OR RENTAL VEHICLES HERE
+
+
+
 
 # Safety
 
@@ -18,3 +29,5 @@ Welcome to the Gremer Lab Resources wiki! We will use this wiki to organize and 
 
 
 # Other useful information
+*ADD LINK TO FIELD WORK PLANNING DOCS HERE
+*ADD LINK TO FIELD PERMITS INSTRUCTIONS HERE
