@@ -8,9 +8,7 @@ Demography
 * Seedbag viability testing
 * iButtons
 
-[Renting a Fleet Car](https://facilities.ucdavis.edu/fleet-services)
 
-[Applying for Permits](https://ucdavis.app.box.com/file/1214829223545)
 
 
  
