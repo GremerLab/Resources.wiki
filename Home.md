@@ -10,7 +10,7 @@ Welcome to the Gremer Lab Resources wiki! We will use this wiki to organize and 
 
 
 # Getting started in the Gremer lab
-
+* Check links for safety information and training in next section
 
 # Safety
 
