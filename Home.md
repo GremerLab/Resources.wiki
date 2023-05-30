@@ -23,11 +23,6 @@ Welcome to the Gremer Lab Resources wiki! We will use this wiki to organize and 
 * [Renting a Fleet Car](https://facilities.ucdavis.edu/fleet-services)
 
 
-
-
-# Safety
-
-
 # Lab projects and protocols
 * [Information on lab projects](https://github.com/GremerLab/Resources/wiki/Lab-projects)
 * [[Protocols]]
