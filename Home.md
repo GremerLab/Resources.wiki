@@ -10,7 +10,7 @@ Welcome to the Gremer Lab Resources wiki! We will use this wiki to organize and 
 
 
 # Getting started in the Gremer lab
-* Make sure you complete safety trainings and orientation as soon as you join!  See section below.  
+* Make sure you complete safety trainings and orientation as soon as you join!  * [[Safety]]
 * [Lab website](https://gremerlab.faculty.ucdavis.edu/)
 * [Lab github](https://github.com/GremerLab)
 * [Shared lab Google Drive](https://drive.google.com/drive/u/0/folders/0AHAZX7xLzF-sUk9PVA)
@@ -26,7 +26,7 @@ Welcome to the Gremer Lab Resources wiki! We will use this wiki to organize and 
 
 
 # Safety
-*[[Safety]]
+
 
 # Lab projects and protocols
 * [Information on lab projects](https://github.com/GremerLab/Resources/wiki/Lab-projects)
