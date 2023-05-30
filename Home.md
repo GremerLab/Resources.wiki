@@ -2,7 +2,12 @@ Welcome to the Gremer Lab Resources wiki! We will use this wiki to organize and 
 
 # Gremer lab expectations
 * [[General Lab Expectations]]
-* [[Personnel Expectations]]
+* [[PI: What you can expect from Jenny]]
+* [[Undergraduate Student Expectations]]
+* [[Graduate Student Expectations]]
+* [[Postdoctoral Researcher Expectations]]
+* [[Technician or Post-baccalaureate Expectations]]
+
 
 # Getting started in the Gremer lab
 
