@@ -25,9 +25,12 @@ Welcome to the Gremer Lab Resources wiki! We will use this wiki to organize and 
 
 
 # Safety
+*ADD LINK TO REQUIRED SAFETY TRAININGS HERE
+*ADD LINK TO SPECIFIC SITE TRAINING HERE
+*ADD LINK TO FIELD SAFETY AND PLANNING DOC(S) HERE
 
 # Lab projects 
-
+* [Information on lab projects](https://github.com/GremerLab/Resources/wiki/Lab-projects)
 
 # Other useful information
 *ADD LINK TO FIELD WORK PLANNING DOCS HERE
