@@ -18,6 +18,7 @@ Welcome to the Gremer Lab Resources wiki! We will use this wiki to organize and 
 * [Lab Member Contact Info](https://ucdavis.app.box.com/file/1055197265732)
 * ADD LINK TO IMPORTANT CONTACTS LIST HERE
 * [[Email mailing lists to join]]
+* If you aren't already added to these google calendars, ask Jenny to add you: Gremer lab availability and meetings, Gremer/Strauss lab balances, and any project specific google calendars
 * ADD LINK TO ORDERING HERE
 * ADD LINK TO INSTRUCTIONS FOR FLEET AND/OR RENTAL VEHICLES HERE
 
