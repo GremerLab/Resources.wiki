@@ -12,7 +12,7 @@ Finally, behave in a manner in shared spaces that maintains a safe, respectful, 
 -	Ask each other which pronouns to use.  
 -	Stay home if you are not feeling well.  
 -	Be courteous to others in shared spaces by not being disruptive and cleaning up after yourself.  Respect personal space and comfort.  
--	Secure space and belongings by keeping doors locked when others aren’t around or space near door(s) are unattended.  Keep track of lab and Storer building keys, do not lend them to others, and keep them in a safe place. 
+-	Secure space and belongings by keeping doors locked when others aren’t around or space near door(s) is not occupied or monitored.  Keep track of lab and Storer building keys, do not lend them to others, and keep them in a safe place. 
 -	Care for equipment, and return items to their original locations after use.   
 -	Do not change or disrupt others experiments or samples, ask explicitly if you need to move anything or change settings for growth chambers, ovens, incubators, or other environments.      
 
