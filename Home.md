@@ -21,6 +21,7 @@ Welcome to the Gremer Lab Resources wiki! We will use this wiki to organize and 
 * If you aren't already added to these google calendars, ask Jenny to add you: Gremer lab availability and meetings, Gremer/Strauss lab balances, and any project specific google calendars
 * ADD LINK TO ORDERING HERE
 * [Renting a Fleet Car](https://facilities.ucdavis.edu/fleet-services)
+* [Lab supplies and equipment checkout sheet](https://docs.google.com/spreadsheets/d/1VguwjLU_wRVnK1hKegTR6GbqguV44uHfODsWveKnkCE/edit#gid=0)
 
 
 # Lab projects and protocols
