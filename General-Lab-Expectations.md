@@ -8,7 +8,13 @@ The Gremer lab is deeply committed to recruiting, training, and promoting schola
 
 We also recognize that in order to do excellent science, we need to take care of ourselves as scientists.  We expect members to be wholly present in the lab when they are there and encourage balancing academic and professional responsibilities with personal lives and goals.  In other words, we respect and encourage finding work-life balance.  We expect members to manage their time effectively and to discuss schedules and work-life balance with their advisor and/or supervisor and we encourage discussion and sharing of resources about achieving this balance.  Managing physical, mental, and emotional health is also critical for us as scientists, humans, and community members.  Please be proactive about self-care and let us know if you need additional resources or assistance with doing so.  
 
-Finally, behave in a manner in shared spaces that maintains a safe, respectful, and pleasant space.  Ask each other which pronouns to use.  Stay home if you are not feeling well.  Be courteous to others in shared spaces by not being disruptive and cleaning up after yourself.  Respect personal space and comfort.  Secure space and belongings by keeping doors locked when others aren’t around, caring for equipment, and returning items to their original locations after use.       
+Finally, behave in a manner in shared spaces that maintains a safe, respectful, and pleasant space.  This includes, but is not limited to:
+-	Ask each other which pronouns to use.  
+-	Stay home if you are not feeling well.  
+-	Be courteous to others in shared spaces by not being disruptive and cleaning up after yourself.  Respect personal space and comfort.  
+-	Secure space and belongings by keeping doors locked when others aren’t around
+-	Care for equipment, and return items to their original locations after use.   
+-	Do not change or disrupt others experiments or samples, ask explicitly if you need to move anything or change settings for growth chambers, ovens, incubators, or other environments.      
 
 ### Communication
 We are committed to clear, open communication that is based on trust and mutual respect.  We also promote the exchange of information, ideas, and resources.  Communication is expected to be guided by the principles of conduct outlined above.  In addition to those guidelines, here are ways we expect communication to proceed:
