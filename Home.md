@@ -36,4 +36,5 @@ Welcome to the Gremer Lab Resources wiki! We will use this wiki to organize and 
 * [UC Davis Title IX office with links to sexual harassment resources](https://compliance.ucdavis.edu/title-ix)
 * ADD LINK TO FIELD WORK PLANNING DOCS HERE
 * [Applying for Permits](https://ucdavis.app.box.com/file/1214829223545)
+* [UC Davis Craft center](https://campusrecreation.ucdavis.edu/recreation/craft-center)
 
