@@ -33,7 +33,7 @@ Welcome to the Gremer Lab Resources wiki! We will use this wiki to organize and 
 
 # Other useful information
 * [UC Davis Student Resources FAQ](https://ebeler.faculty.ucdavis.edu/resources/faq-student-resources/)
-* Health and wellness resources for staff [UC Davis Academic Staff Assistance program](https://www.hr.ucdavis.edu/departments/asap)
+* Health and wellness resources for staff: [UC Davis Academic Staff Assistance program](https://www.hr.ucdavis.edu/departments/asap)
 * [UC Davis Ombuds office](https://ombuds.ucdavis.edu/resources)
 * [UC Davis Title IX office with links to sexual harassment resources](https://compliance.ucdavis.edu/title-ix)
 * [UC Davis Craft center](https://campusrecreation.ucdavis.edu/recreation/craft-center)
