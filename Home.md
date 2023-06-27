@@ -17,7 +17,7 @@ Welcome to the Gremer Lab Resources wiki! We will use this wiki to organize and 
 * [Shared lab Google Drive](https://drive.google.com/drive/u/0/folders/0AHAZX7xLzF-sUk9PVA)
 * [Lab Box drive](https://ucdavis.app.box.com/folder/6779610130?s=588up9sosa4b6lw4pa093wp3nyhue6to)
 * [Lab Member Contact Info](https://ucdavis.app.box.com/file/1055197265732)
-* ADD LINK TO IMPORTANT CONTACTS LIST HERE
+* [Important contacts List](https://ucdavis.app.box.com/file/700812752737) *doc will be updated 
 * [[Email mailing lists to join]]
 * ADD LINK TO ORDERING HERE
 * [Renting a Fleet Car](https://facilities.ucdavis.edu/fleet-services)
