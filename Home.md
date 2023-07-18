@@ -9,7 +9,7 @@ Welcome to the Gremer Lab Resources wiki! We will use this wiki to organize and 
 * [[Technician or Post-baccalaureate Expectations]]
 
 
-# Getting started in the lab
+# Getting started 
 * If you aren't already added to these google calendars, ask Jenny to add you: Gremer lab availability and meetings, Gremer/Strauss lab balances, and any project specific google calendars
 * [[Safety]]
 * [Lab website](https://gremerlab.faculty.ucdavis.edu/), if you are a postdoc, grad student, or technican, please send a photo and bio to Jenny to be added.  
