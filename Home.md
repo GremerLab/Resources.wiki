@@ -1,6 +1,6 @@
 Welcome to the Gremer Lab Resources wiki! We will use this wiki to organize and provide links to Gremer lab resources, information, and projects.  
 
-# Gremer lab expectations
+# Lab expectations
 * [[General Lab Expectations]]
 * [[PI: What you can expect from Jenny]]
 * [[Undergraduate Student Expectations]]
@@ -9,7 +9,7 @@ Welcome to the Gremer Lab Resources wiki! We will use this wiki to organize and 
 * [[Technician or Post-baccalaureate Expectations]]
 
 
-# Getting started in the Gremer lab
+# Getting started in the lab
 * If you aren't already added to these google calendars, ask Jenny to add you: Gremer lab availability and meetings, Gremer/Strauss lab balances, and any project specific google calendars
 * [[Safety]]
 * [Lab website](https://gremerlab.faculty.ucdavis.edu/), if you are a postdoc, grad student, or technican, please send a photo and bio to Jenny to be added.  
