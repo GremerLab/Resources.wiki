@@ -37,4 +37,5 @@ Welcome to the Gremer Lab Resources wiki! We will use this wiki to organize and 
 * [UC Davis Ombuds office](https://ombuds.ucdavis.edu/resources)
 * [UC Davis Title IX office with links to sexual harassment resources](https://compliance.ucdavis.edu/title-ix)
 * [UC Davis Craft center](https://campusrecreation.ucdavis.edu/recreation/craft-center)
+* [UC Davis Outdoor Adventures](https://campusrecreation.ucdavis.edu/outdoor-adventures)
 
