@@ -4,7 +4,7 @@ This page is to organize and summarize ongoing and past projects in the lab. Ple
 ## Streptanthus tortuosus life history and demography
 
 ### Description 
-_This project aims to build integrative demographic models to better predict population persistence and species' response to climate change. More specifically, we will use genomics to quantify genetic variation among individuals; spectral remote sensing to understand the impact of stressors, the environment, and genotype on plant physiology and growth; and a demographic modeling framework to integrate and scale these measures to understand and predict the factors underlying population persistence or extinction. To accomplish these goals, we are conducting common garden experiments, at both high and low elevation, with _Streptanthus tortuosus_.  _
+_add description here_
 ### Data
 _add links to data files or folders here_
 ### Code and repos
@@ -18,13 +18,12 @@ _See [Dimensions Github](https://github.com/StreptanthusDimensions)_
 ## IntBIO: Integrative Demography: Combining Ecology, Remote Sensing, and Genomics to Understand Population Dynamics
 
 ### Description 
-_add description here_
+_This project aims to build integrative demographic models to better predict population persistence and species' response to climate change. More specifically, we will use genomics to quantify genetic variation among individuals; spectral remote sensing to understand the impact of stressors, the environment, and genotype on plant physiology and growth; and a demographic modeling framework to integrate and scale these measures to understand and predict the factors underlying population persistence or extinction. To accomplish these goals, we are conducting common garden experiments, at both high and low elevation, with _Streptanthus tortuosus_. _
 ### Data
 _add links to data files or folders here_
 ### Code and repos
 _UCD Common Garden: (https://github.com/IntBio-UCD)_
 _WL2 Common Garden: (https://github.com/BrandieQC/WL2_garden_analysis)_
-
 ### Presentations and papers 
 _add links to presentations and manuscripts here_
 
