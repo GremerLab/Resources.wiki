@@ -22,7 +22,7 @@ _add description here_
 ### Data
 _add links to data files or folders here_
 ### Code and repos
-_add links to repos here_
+(https://github.com/IntBio-UCD)
 ### Presentations and papers 
 _add links to presentations and manuscripts here_
 
