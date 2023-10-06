@@ -45,3 +45,13 @@ _add links to data files or folders here_
 _add links to repos here_
 ### Presentations and papers 
 _add links to presentations and manuscripts here_
+
+## Seed Traits and HMMs project
+### Description 
+This project, led by Marina LaForgia, investigates whether spatial and temporal dispersal trade off in annual plants and whether this trade-off can be explained by seed traits. Spatial and temporal dispersal probabilities were estimated using hidden Markov models applied to long-term plant presence/absence data. Seeds of ~300 species were collected from various locations throughout CA and AZ and supplemented with seeds from the California Botanic Garden and the USDA GRIN. Eleven seed traits were measured between 2021 and 2023. This project was funded by a USDA NIFA Postdoctoral Fellowship and a L'Oreal For Women in Science Fellowship. Collaborators include Drs. Lauren Hallett, Susan Harrison, Pierre-Olivier Cheptou, Loralee Larios, and Larry Venable. Two papers are being written from this project, one exploring these trade-offs in native vs non-native species at the UC McLaughlin Natural Reserve and another exploring how this trade-off and the traits underlying the trade-off vary across an aridity gradient.
+### Data
+[Google Drive Link](https://drive.google.com/drive/folders/14ACAhPEXFt7OnxpKrUzYfJJ5Pnaey46c?usp=sharing)
+### Code and repos
+[McLaughlin HMM Repo](https://github.com/marinalaforgia/McLaughlin-HMM)
+### Presentations and papers 
+[Presentations](https://ucdavis.app.box.com/folder/229598675300)
