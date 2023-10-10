@@ -22,7 +22,7 @@ This project aims to build integrative demographic models to better predict popu
 ### Data
 _add links to data files or folders here_
 ### Code and repos
-_https://github.com/IntBio-UCD_
+_See [IntBio Github](https://github.com/IntBio-UCD)_
 ### Presentations and papers 
 _add links to presentations and manuscripts here_
 
