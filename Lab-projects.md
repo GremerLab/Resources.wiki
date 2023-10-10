@@ -22,7 +22,7 @@ This project aims to build integrative demographic models to better predict popu
 ### Data
 _add links to data files or folders here_
 ### Code and repos
-_UCD Common Garden: (https://github.com/IntBio-UCD); WL2 Common Garden: (https://github.com/BrandieQC/WL2_garden_analysis)_
+_https://github.com/IntBio-UCD_
 ### Presentations and papers 
 _add links to presentations and manuscripts here_
 
