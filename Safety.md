@@ -26,7 +26,7 @@ In addition to lab safety trainings that you will do online or in the lab, here 
 
 Campus safety contacts:
 * UC Davis Dispatch 
-530-742-1230
+(530) 742-1230
 
 * Brenda Cameron, EVE Department Safety Coordinator
 (530) 752-2937 | bbcameron@ucdavis.edu
