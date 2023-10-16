@@ -17,8 +17,8 @@ Please complete the following lab specific safety trainings through [Risk and Sa
 If you will work in any of the greenhouses on campus- including Orchard Park- please find a time to complete the [Greenhouse Safety Training](https://greenhouses.caes.ucdavis.edu/greenhouse-safety). You will need to submit your certificate to the greenhouse manager to obtain an Orchard Park key.
 
 CEF Safety Training is required for entrance into the Controlled Environment Facility to use growth chambers. Access is granted through the Aggie Access sign in portal. 
-* Sign up for Controlled Environment Facility training in the LMS learning portal. https://uc.sumtotal.host/core/pillarRedirect?relyingParty=LM&url=app%2Fmanagement%2FLMS_ActDetails.aspx%3FActivityId%3D630736%26UserMode%3D0. 
-* Sign up for Aggie Access using this link: https://aggieaccess.ucdavis.edu/request-credentials 
+* Sign up for [Controlled Environment Facility training in the LMS learning portal](https://uc.sumtotal.host/core/pillarRedirect?relyingParty=LM&url=app%2Fmanagement%2FLMS_ActDetails.aspx%3FActivityId%3D630736%26UserMode%3D0) 
+* Sign up for [Aggie Access] (https://aggieaccess.ucdavis.edu/request-credentials) 
 
 In addition to lab safety trainings that you will do online or in the lab, here are links to our safety documents: 
 * [Lab Safety Documents](https://ucdavis.app.box.com/folder/8615965389)
