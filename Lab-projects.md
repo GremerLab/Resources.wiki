@@ -58,9 +58,13 @@ This project, led by Marina LaForgia, investigates whether spatial and temporal 
 
 ## Testing Intraspecific Defense Trade-offs in S. tortuosus
 ### Description
-This project, led by Danielle De La Pascua, 
+This project, led by Danielle De La Pascua, aim to test key defense strategy and growth trade-offs within a species. While these trade-offs hold among species, they may not hold when we look within species. Shared genetic similarity coupled with differences in environment may drive positive relationships between these traits instead - where populations in higher resource areas may be able to invest in higher constitutive and induced defenses as well as growth. This experiment, which induced defenses using cabbage white caterpillars, aims to test this hypothesis. Preliminary results suggest that different populations have different defense profiles.
+
+### Code and repos
 
 ## Herbivory & Drought effects on life history & seed defenses 
 ### Description
-This project, led by Elena Suglia and Danielle De La Pascua
+This project, led by Elena Suglia and Danielle De La Pascua, investigates the effects of variation in herbivory timing and drought on key life history  traits (such as phenology and fecundity), and on investment in seed defenses. This experiment was performed during the Summer of 2021, where 8 populations of S. tortuosus were exposed to 5 different watering treatments spanning different levels of water availability and 3 simulated herbivory treatments (no herbivory, herbivory during flowering, herbivolry during fruiting). 
+
+## Code an repos
 
