@@ -55,3 +55,12 @@ This project, led by Marina LaForgia, investigates whether spatial and temporal 
 [McLaughlin HMM Repo](https://github.com/marinalaforgia/McLaughlin-HMM)
 ### Presentations and papers 
 [Presentations](https://ucdavis.app.box.com/folder/229598675300)
+
+## Testing Intraspecific Defense Trade-offs in S. tortuosus
+### Description
+This project, led by Danielle De La Pascua, 
+
+## Herbivory & Drought effects on life history & seed defenses 
+### Description
+This project, led by Elena Suglia and Danielle De La Pascua
+
