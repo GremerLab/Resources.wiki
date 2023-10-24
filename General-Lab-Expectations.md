@@ -10,7 +10,7 @@ We also recognize that in order to do excellent science, we need to take care of
 
 Finally, behave in a manner in shared spaces that maintains a safe, respectful, and pleasant space.  This includes, but is not limited to:
 -	Ask each other which pronouns to use.  
--	Stay home if you are not feeling well.  
+-	Stay home if you are not feeling well.  Also follow current health and safety guidelines, including those for COVID-19.  
 -	Be courteous to others in shared spaces by not being disruptive and cleaning up after yourself.  
 -	Respect personal space and comfort.  
 -	Secure space and belongings by keeping doors locked when others aren’t around or space near door(s) is not occupied or monitored.  Keep track of lab and Storer building keys, do not lend them to others, and keep them in a safe place. 
