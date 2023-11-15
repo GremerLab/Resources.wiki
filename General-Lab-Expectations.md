@@ -95,7 +95,7 @@ Our data management protocol includes:
 The nature of our community is that folks, besides Jenny, will eventually move on.  When that time comes, we ask you to:
 -	Provide clear communication about your departure schedule and coordinate meeting with Jenny or your advisor/supervisor before you go.
 -	Provide clear documentation of your data, analyses, and samples.  Follow the guidelines above in data management. 
--	Upload any presentations, posters, or manuscripts (or theses) related to your work on the Gremer lab Box drive in the appropriate folder.  
+-	Upload any presentations, posters, or manuscripts (or theses) related to your work on the Gremer lab Box drive in the appropriate folder.  Google drive is NOT a good long-term storage option, so make sure you have saved your work to Box or other appropriate folders.  
 -	Turn in your keys to the EVE office and/or any other offices (e.g. Plant Biology) and let Jenny know that you did so.  
 -	Provide your contact information.  
 -	Keep in touch!  One of our (Jenny’s at least) favorite things is to hear what folks are up to after they leave the lab. We encourage you to keep in touch about ongoing projects as well.  
