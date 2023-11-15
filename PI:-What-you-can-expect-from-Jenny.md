@@ -1,7 +1,4 @@
-What you can expect from Jenny Gremer (PI)
-
-
-My goal is to train independent scholars, scientists, and professionals.  Ensuring clear, open, and honest communication and expectations is critical to achieving that, as is having a good working relationship that is based on trust and mutual respect.  In addition to the [general Gremer lab expectations]( https://github.com/GremerLab/Resources/wiki/General-Lab-Expectations), you can expect me to:
+What you can expect from Jenny Gremer (PI): My goal is to train independent scholars, scientists, and professionals.  Ensuring clear, open, and honest communication and expectations is critical to achieving that, as is having a good working relationship that is based on trust and mutual respect.  In addition to the [general Gremer lab expectations]( https://github.com/GremerLab/Resources/wiki/General-Lab-Expectations), you can expect me to:
 -	Help you identify and achieve your academic and career goals and build skills, knowledge, experience, and resources towards them.  
 -	Provide tailored mentorship on research ideas and projects, from idea development through implementation through to communication of results in scientific journals and other formats.  
 -	Meet with you regularly to discuss science, progress, professional development, and careers.  
