@@ -36,6 +36,7 @@ Welcome to the Gremer Lab Resources wiki! We will use this wiki to organize and 
 * [Ecology and Evolution Seminar (Thursdays)](https://docs.google.com/document/d/1VKm8ncem1jZxgYZtGTFlDNADE0TjmiwD2DqWHr-E2ok/edit)
 * [Plant Biology Seminar (Fridays)](https://pbi.ucdavis.edu/all-events)
 * [Storer Lecture Series](https://biology.ucdavis.edu/news-events/events)
+* Info on [hosting seminar speakers](https://docs.google.com/document/d/1PnpepjGmcMP2RbVX-gvduHqHhvWQBDCd/edit)
 
 # Other useful information
 * [UC Davis Student Resources FAQ](https://ebeler.faculty.ucdavis.edu/resources/faq-student-resources/)
