@@ -31,8 +31,13 @@ Welcome to the Gremer Lab Resources wiki! We will use this wiki to organize and 
 * ADD LINK TO FIELD WORK PLANNING DOCS HERE
 * [Applying for Permits](https://ucdavis.app.box.com/file/1214829223545)
 
+# Relevant seminar series
+* [CPB Seminar (Tuesdays)](https://cpb.ucdavis.edu/cpb-tuesday-seminar)
+* [Ecology and Evolution Seminar (Thursdays)](https://docs.google.com/document/d/1VKm8ncem1jZxgYZtGTFlDNADE0TjmiwD2DqWHr-E2ok/edit)
+* [Plant Biology Seminar (Fridays)](https://pbi.ucdavis.edu/all-events)
+* [Storer Lecture Series](https://biology.ucdavis.edu/news-events/events)
+
 # Other useful information
-* EVE 
 * [UC Davis Student Resources FAQ](https://ebeler.faculty.ucdavis.edu/resources/faq-student-resources/)
 * Health and wellness resources for staff: [UC Davis Academic Staff Assistance program](https://www.hr.ucdavis.edu/departments/asap)
 * [UC Davis Ombuds office](https://ombuds.ucdavis.edu/resources)
@@ -40,3 +45,5 @@ Welcome to the Gremer Lab Resources wiki! We will use this wiki to organize and 
 * [UC Davis Craft center](https://campusrecreation.ucdavis.edu/recreation/craft-center)
 * [UC Davis Outdoor Adventures](https://campusrecreation.ucdavis.edu/outdoor-adventures)
 * [EVE online room reservations](https://cows.ucdavis.edu/EVE)
+* Campus bike resources and info: [Bike education and resources](https://shcs.ucdavis.edu/health-and-wellness/physical-activity/helmet-hair-dont-care), [Campus bike program (TAPS)](https://taps.ucdavis.edu/bicycleprogram)
+
