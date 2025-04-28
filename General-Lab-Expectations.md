@@ -49,6 +49,15 @@ _Social events_:
 
 While not required, we encourage members to join us for social lab functions like potlucks, craft nights, or other events.  These events give us an opportunity to get to know each other in addition to our science and promote team work and community.  We expect behavior at these events to follow the conduct guidelines above- be present, kind, respectful, and engaged.  
 
+### Lab Conflict Guidelines
+Our overarching philosophy is that we approach conflict with mutual respect and open-mindedness, that conflict is normal, and it is okay to disagree.  We will approach conflict with the goal of resolution.  
+
+We agree that conflict should be addressed proactively, and prefer that conflict be approached directly and one-on-one.  If possible, we would like to have advance notice of any issue that needs to be discussed and to limit the amount of time between that notice and the discussion as much as possible. Beginning any discussions with a statement about the motivation of the conversation, including respect and valuing the professional (and/or personal) relationship, is important. Be aware of and acknowledge power dynamics and imbalances that may be at play, and consider discussing these dynamics and what potential consequences there may be, if any.  
+
+We appreciate approaching discussions clearly, calmly, and respectfully, as well as with active listening.  We should have constructive conversations that focus on the issue or problem at hand, instead of focusing on qualities or aspects of the people involved, and should stay open-minded and limit any defensive or accusatory behaviors.  Using[ “I” statements ](https://veryspecialtales.com/i-statements-examples-worksheets/)is encouraged, as is being solution-oriented.  Allow space for each person to process what is being discussed, be patient, and don’t interrupt.  In some cases, it may be necessary to pause the conversation and come back to it. A pause should be mutually agreed upon and should include a plan for resuming the conversation. Using the intervening time to develop solutions is encouraged.  
+
+While we approach conflict with the goal of resolving it ourselves, we recognize that there may be times when we are unable to find resolution on our own.  In those situations, we may involve a third party by mutual agreement, with discussion of whom and what the person’s role will be in mediation.  This third-party can be a lab member, colleague or peer, or ombuds-person, depending on the situation and their role.
+
 ### Authorship and contributions
 
 Authorship contributions will be assessed based on contributions to the following key components of a scientific study:
