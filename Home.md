@@ -20,6 +20,7 @@ Welcome to the Gremer Lab Resources wiki! We will use this wiki to organize and 
 * Important contacts List: see contact list section [in this document](https://docs.google.com/document/d/1_xQtMxW4LjP78s_oCU0d03kkxPV09Uhb4sR0YQ__50k/edit)  *doc needs to be updated 
 * [[Email mailing lists to join]]
 * Information on ordering: see Ordering section [here](https://ucdavis.app.box.com/file/700812752737) *doc needs to be updated
+* email everequest@ucdavis.edu for ordering and other administrative requests
 * [Renting a Fleet Car](https://facilities.ucdavis.edu/fleet-services)
 * [Lab supplies and equipment checkout sheet](https://docs.google.com/spreadsheets/d/1VguwjLU_wRVnK1hKegTR6GbqguV44uHfODsWveKnkCE/edit#gid=0)
 
